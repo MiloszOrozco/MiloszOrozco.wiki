@@ -1,0 +1,5 @@
+<iframe width="560" height="315" src="https://www.youtube.com/embed/VPwey1UZ-ak" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+Most Hated Players In NBA History (2021) Why Were They Were So Disliked?
+
+We often learn about the most likable and beloved players of any sport. In basketball, it's no different. Most have heard of Dr. J, Michael Jordan, Kobe Bryant, and & Lebron James. These are some of the most admired players in NBA history. But not every player is so well-liked. Like Reggie Miller, Isiah Thomas, Charles Barkley & Vernon Maxwell were known to be very controversial during their playing days. Some actions off of the court have been highly questionable. Why are these players so hated? The most hated players in NBA history examines why. Why were these players so disliked? Most of the hated players who are disliked are also some of the best players ever. In this video, we will examine why this is so.
